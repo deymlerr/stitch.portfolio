@@ -1,0 +1,21 @@
+body {
+            background-color: #0b1326;
+            color: #dae2fd;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .cosmic-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(80, 223, 154, 0.05) 0%, rgba(11, 19, 38, 1) 70%);
+        }
+        .glass-card {
+            backdrop-filter: blur(12px);
+            background: rgba(45, 52, 73, 0.2);
+            border: 1px solid rgba(80, 223, 154, 0.05);
+        }
+#viewproj{
+    font-variation-settings: 'FILL'0;
+}
+
+#livedemo{
+    font-variation-settings: 'FILL'1;
+}
